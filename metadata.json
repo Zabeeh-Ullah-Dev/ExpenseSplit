@@ -1,0 +1,8 @@
+{
+  "name": "ExpenseSplit",
+  "description": "Split shared expenses with roommates and friends, track who owes whom, and settle up with simplified debts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
