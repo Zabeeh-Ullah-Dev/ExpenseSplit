@@ -8,6 +8,12 @@ This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/63f3ae03-8464-4d3f-9c3d-9fbf57f1f928
 
+## Live Demo
+
+**Live demo:** https://expensesplit-gamma.vercel.app
+
+> Note: the live deployment uses seed/local data in the browser; there is no shared backend or multi-user sync yet.
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
